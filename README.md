@@ -1,6 +1,6 @@
 # Useful links from X
 
-341 useful websites and tools that people on X recommended, usually in posts that end with "thank me later". Every link is opened to check it is live, sorted into a category and explained in one plain line. Nobody can pay to be listed.
+346 useful websites and tools that people on X recommended, usually in posts that end with "thank me later". Every link is opened to check it is live, sorted into a category and explained in one plain line. Nobody can pay to be listed.
 
 This file is rebuilt every day from [thankmelater.gg](https://thankmelater.gg), where you can search, filter by "no sign-up", "open source" or "students", and save links into your own topics. It is free and needs no account.
 
@@ -29,13 +29,14 @@ Found a link worth adding, or a dead one? [Send it here](https://thankmelater.gg
 - [LLM Dojo](https://llmdojo.dev/) - A free interactive course and interview prep for AI and ML engineers, with hands-on labs. Shared by [adxtyahq](https://x.com/adxtyahq) on X.
 - [better-vault](https://www.better-vault.dev/) - Chat with your PDFs, notes and web pages and get answers with sources. Shared by [KhalidDevLog](https://x.com/KhalidDevLog) on X.
 - [Ollama](https://ollama.com/) - The easiest way to run open AI models on your own computer or in the cloud, on Mac, Windows and Linux. Shared by [whizz_xD](https://x.com/whizz_xD) on X.
+- [Directly Chat with Frontier AI Coding Models](https://arena.ai/code/direct?model_a=gpt-6.3-astra-medium) - Chat directly with leading coding AI models. Compare outputs, test prompts, and explore the most capable systems in one place. Shared by [0xileri](https://x.com/0xileri) on X.
 - [Monid Free Social API](https://monid.ai/lp/free-social-api) - A free way for your AI to search Reddit, TikTok and YouTube. Shared by [Jasperli0122](https://x.com/Jasperli0122) on X.
 - [Student Offers](https://www.studentoffers.co/) - Verified student discounts on software, AI tools, tech, fashion and travel. Shared by [Sumitboy_007](https://x.com/Sumitboy_007) on X.
 - [Astra Gallery](https://gpt6-3-library.vercel.app/) - A daily-updated gallery of things people made with GPT-6.3 Astra, with the prompts to copy. Shared by [0xMovez](https://x.com/0xMovez) on X.
 - [100x-claude-engineer](https://github.com/RitOnchain/100x-claude-engineer) - A free Claude setup that aims to make it code like a senior engineering team. Shared by [RitOnchain](https://x.com/RitOnchain) on X.
 - [Every free way to make AI video](https://openvibes.si/ai-video) - A checked list of 207 free tools and models for making AI videos. Shared by [eng_khairallah1](https://x.com/eng_khairallah1) on X.
-- [Hugging Face Spaces](https://huggingface.co/spaces) - Try thousands of free AI apps and demos made by the community. Shared by [jasoncoderx_ai](https://x.com/jasoncoderx_ai) on X.
 - [Napkin AI](https://www.napkin.ai/) - Turn your writing into diagrams, mind maps and slides with AI. Shared by [jasoncoderx_ai](https://x.com/jasoncoderx_ai) on X.
+- [Hugging Face Spaces](https://huggingface.co/spaces) - Try thousands of free AI apps and demos made by the community. Shared by [jasoncoderx_ai](https://x.com/jasoncoderx_ai) on X.
 - [GitHub](https://github.com/beamnxw/ai-subscription-killers) - A list of 76 free alternatives to paid AI tools, with setup steps for each. Shared by [beamnxw](https://x.com/beamnxw) on X.
 - [prompts.chat](https://prompts.chat/prompts) - A big community library of free prompts to copy into ChatGPT, Claude or Gemini. Shared by [eng_khairallah1](https://x.com/eng_khairallah1) on X.
 - [uikits.tech](https://uikits.tech/) - Add-on packs that stop AI-built apps from looking bland and generic. Shared by [neerajjj6785](https://x.com/neerajjj6785) on X.
@@ -44,10 +45,10 @@ Found a link worth adding, or a dead one? [Send it here](https://thankmelater.gg
 - [Jeph (@iiamjeph)](https://transformer.gg/c/iiamjeph) - Jeph explores the AI frontier, sharing hands-on demos of AI-generated video, animation and tools, plus quick takes on new model releases. Shared by [iiamjeph](https://x.com/iiamjeph) on X.
 - [Imageory Get images & prompts](https://imageory.in/) - A personal AI-image gallery with prompts, one click away. Shared by [Palakonweb](https://x.com/Palakonweb) on X.
 - [Claude for Open Source](https://claude.com/contact-sales/claude-for-oss) - Open-source maintainers can apply for free access to Claude. Shared by [mfardecrouz](https://x.com/mfardecrouz) on X.
-- [Impeccable](https://impeccable.style/) - Gives your AI coding helper real design taste to critique and polish your UI. Shared by [hooeem](https://x.com/hooeem) on X.
+- [Vercel Agent Skills](https://github.com/vercel-labs/agent-skills) - Vercel's free skills that help AI coding agents design better interfaces. Shared by [hooeem](https://x.com/hooeem) on X.
 - [Prompt Kit](https://www.prompt-kit.com/) - Free open-source building blocks made specifically for AI chat apps. Shared by [hooeem](https://x.com/hooeem) on X.
 - [AI Elements](https://elements.ai-sdk.dev/) - Ready-made parts for building AI chat screens, code blocks and answers. Shared by [hooeem](https://x.com/hooeem) on X.
-- [Vercel Agent Skills](https://github.com/vercel-labs/agent-skills) - Vercel's free skills that help AI coding agents design better interfaces. Shared by [hooeem](https://x.com/hooeem) on X.
+- [Impeccable](https://impeccable.style/) - Gives your AI coding helper real design taste to critique and polish your UI. Shared by [hooeem](https://x.com/hooeem) on X.
 - [Duck.ai](https://duck.ai/) - Use ChatGPT, Claude and other AIs privately - free, no account needed. Shared by [sai0xgen](https://x.com/sai0xgen) on X.
 - [Jakeschincariol/founder-skill](https://github.com/Jakeschincariol/founder-skill) - Eleven free Claude add-ons that stress-test your business idea before you build. Shared by [CesareDadamo](https://x.com/CesareDadamo) on X.
 - [AI Agent Skills Directory](https://skill-directory.pages.dev/) - Browse and copy ready-made skills that teach AI assistants new tricks. Shared by [zoxilsi](https://x.com/zoxilsi) on X.
@@ -90,33 +91,35 @@ Found a link worth adding, or a dead one? [Send it here](https://thankmelater.gg
 - [Pre-launch checks (Copybook)](https://copybook.page/c/before-you-ship) - A checklist to run through so nothing breaks the day you launch. Shared by [Voxyz_ai](https://x.com/Voxyz_ai) on X.
 - [Student Discounts 128 Verified Student Discounts, Free Software & AI Perks](https://studentiddiscount.vercel.app/) - 128 verified student discounts, with free developer software, AI credits and cloud grants. Shared by [Bhavyaztwt](https://x.com/Bhavyaztwt) on X.
 - [GitHub](https://github.com/openai/codex) - Lightweight coding agent that runs in your terminal - openai/codex. Shared by [slash1sol](https://x.com/slash1sol) on X.
+- [Machine Learning Coding Practice TensorTonic](https://www.tensortonic.com/) - TensorTonic is a free platform for machine learning coding practice and ML interview prep where you implement ML algorithms. Shared by [dishafaujdar](https://x.com/dishafaujdar) on X.
 - [GitHub](https://github.com/TubeLabHQ/youtube-research-skills) - AI agent skills for YouTube research. Shared by [kabNFA](https://x.com/kabNFA) on X.
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) - Turns any website into clean data that AI tools can read and use. Shared by [0xdierich](https://x.com/0xdierich) on X.
 - [GitDiagram](https://gitdiagram.com/) - Paste a GitHub project link and get a picture of how it's built. Shared by [akramcodez](https://x.com/akramcodez) on X.
-- [shadcn/ui](https://ui.shadcn.com/) - Popular free website parts you copy into your own project and tweak. Shared by [Dionisselamii](https://x.com/Dionisselamii) on X.
 - [Origin UI (coss)](https://coss.com/ui) - Free, accessible website parts you can copy into your own project. Shared by [Dionisselamii](https://x.com/Dionisselamii) on X.
 - [Motion-Primitives](https://motion-primitives.com/) - Free animated website parts to make your pages feel alive. Shared by [Dionisselamii](https://x.com/Dionisselamii) on X.
+- [shadcn/ui](https://ui.shadcn.com/) - Popular free website parts you copy into your own project and tweak. Shared by [Dionisselamii](https://x.com/Dionisselamii) on X.
 - [Vercel Web Interface Guidelines](https://vercel.com/design/guidelines) - Vercel's checklist for making fast, easy-to-use websites. Shared by [Dionisselamii](https://x.com/Dionisselamii) on X.
-- [Tremor](https://www.tremor.so/) - Free ready-made charts and dashboard parts for analytics and finance apps. Shared by [hooeem](https://x.com/hooeem) on X.
+- [Motion](https://motion.dev/) - Free library for adding smooth animations and gestures to websites. Shared by [hooeem](https://x.com/hooeem) on X.
 - [Base UI](https://base-ui.com/) - Free unstyled React parts that work for everyone, styled however you like. Shared by [hooeem](https://x.com/hooeem) on X.
 - [Preline UI](https://preline.co/) - Free ready-made building blocks for clean apps and websites. Shared by [hooeem](https://x.com/hooeem) on X.
 - [React Three Fiber](https://r3f.docs.pmnd.rs/) - Lets developers build interactive 3D scenes right inside React websites. Shared by [hooeem](https://x.com/hooeem) on X.
-- [Motion](https://motion.dev/) - Free library for adding smooth animations and gestures to websites. Shared by [hooeem](https://x.com/hooeem) on X.
+- [Tremor](https://www.tremor.so/) - Free ready-made charts and dashboard parts for analytics and finance apps. Shared by [hooeem](https://x.com/hooeem) on X.
 - [gofunc](https://gofunc.xyz/) - A free, open source lab that shows how Go programs run, with live goroutine and trace views. Shared by [Keshavdotdev](https://x.com/Keshavdotdev) on X.
 - [GitWorth](https://my.gitworth.workers.dev/) - Turn your GitHub stars, contributions, followers and account age into a shareable dollar figure. Just for fun. Shared by [jatinprajapat29](https://x.com/jatinprajapat29) on X.
+- [EngineerPath](https://www.engineerpath.site/) - Understand AI engineering from the first principles to the final deploy. Shared by [CodeWithAmann](https://x.com/CodeWithAmann) on X.
 - [SwipeUI](https://swipeui.app/) - 165 ready-made animated components for React Native and Expo apps, some free and the full set paid. Shared by [Breajklo](https://x.com/Breajklo) on X.
 - [Pin UI](https://www.pinui.xyz/) - Free website components built from Pinterest-style designs, ready to copy. Shared by [RachitThakur146](https://x.com/RachitThakur146) on X.
 - [Codex for Open Source OpenAI](https://openai.com/form/codex-for-oss/) - Open-source maintainers can apply for free ChatGPT Pro and AI code review. Shared by [codewithimanshu](https://x.com/codewithimanshu) on X.
 - [Uiverse](https://uiverse.io/) - A big free library of buttons, loaders and effects you can copy into your site. Shared by [ahamam101](https://x.com/ahamam101) on X.
 - [System Design Sketchbook](https://www.sketchbook.site/) - Practice system design questions by sketching your answer, then compare with worked solutions. Shared by [GonnabeNikhil](https://x.com/GonnabeNikhil) on X.
 - [NotchOwl](https://www.notchowl.com/) - Control your AI agents right from your MacBook's notch. Shared by [AdityaShips](https://x.com/AdityaShips) on X.
-- [Tailark](https://tailark.com/) - Ready-made landing page sections you can plug into your site. Shared by [samsttnai](https://x.com/samsttnai) on X.
 - [Kokonut UI](https://kokonutui.com/) - 100+ free website parts for building polished AI and web apps. Shared by [samsttnai](https://x.com/samsttnai) on X.
+- [Tailark](https://tailark.com/) - Ready-made landing page sections you can plug into your site. Shared by [samsttnai](https://x.com/samsttnai) on X.
 - [andrui](https://ui.zhaoandrew.me/ui) - Free website sections, shaders and components to copy as code or a prompt. Shared by [bndrw88](https://x.com/bndrw88) on X.
 - [FreeAI](https://www.freeai.com/) - A free AI coding agent that runs on the free tiers of many AI providers. Shared by [Ritanshu347](https://x.com/Ritanshu347) on X.
+- [ray.so](https://ray.so/) - Turn your code snippets into beautiful images that are easy to share. Shared by [DeepStarts](https://x.com/DeepStarts) on X.
 - [Transform](https://transform.tools/) - Convert code, JSON and other data formats into one another right in your browser. Shared by [DeepStarts](https://x.com/DeepStarts) on X.
 - [readme.so](https://readme.so/) - Build a good project README by picking from ready-made sections. Shared by [DeepStarts](https://x.com/DeepStarts) on X.
-- [ray.so](https://ray.so/) - Turn your code snippets into beautiful images that are easy to share. Shared by [DeepStarts](https://x.com/DeepStarts) on X.
 - [DevDocs](https://devdocs.io/) - All the developer documentation in one fast, searchable place that works offline. Shared by [lisa_aiish](https://x.com/lisa_aiish) on X.
 - [Just Lock In](https://justlock.in/) - A free weekly list of 20 startup ideas people are actually asking for, with competitors listed. Shared by [KushBang1](https://x.com/KushBang1) on X.
 - [Shopify AI Toolkit](https://github.com/Shopify/shopify-ai-toolkit) - Add-ons that help AI coding tools build apps for Shopify stores. Shared by [oderajoseph](https://x.com/oderajoseph) on X.
@@ -128,79 +131,79 @@ Found a link worth adding, or a dead one? [Send it here](https://thankmelater.gg
 - [Can I use](https://caniuse.com/) - Check which browsers support a CSS or JavaScript feature before you ship it. Shared by [shanayayacodes](https://x.com/shanayayacodes) on X.
 - [upstash/context7](https://github.com/upstash/context7) - Gives AI coding tools up-to-date docs so they stop guessing how libraries work. Shared by [oderajoseph](https://x.com/oderajoseph) on X.
 - [Security Headers](https://securityheaders.com/) - Scan your website's security settings and get a simple grade. Shared by [rakeshvanam45](https://x.com/rakeshvanam45) on X.
+- [mitmproxy](https://www.mitmproxy.org/) - See and edit the web traffic between your app and the internet, for debugging. Shared by [ymgbuilds](https://x.com/ymgbuilds) on X.
 - [PGTune](https://pgtune.leopard.in.ua/) - Get recommended database settings based on your computer and workload. Shared by [ymgbuilds](https://x.com/ymgbuilds) on X.
 - [Bruno](https://www.usebruno.com/) - A free tool for testing APIs that keeps everything in your project folder. Shared by [ymgbuilds](https://x.com/ymgbuilds) on X.
-- [mitmproxy](https://www.mitmproxy.org/) - See and edit the web traffic between your app and the internet, for debugging. Shared by [ymgbuilds](https://x.com/ymgbuilds) on X.
-- [React Email](https://react.email/) - Build good-looking emails with simple, reusable code pieces. Shared by [ymgbuilds](https://x.com/ymgbuilds) on X.
-- [mise](https://mise.jdx.dev/) - One command-line tool to manage all your developer tools and project settings. Shared by [ymgbuilds](https://x.com/ymgbuilds) on X.
 - [Atuin](https://atuin.sh/) - Saves your terminal history and syncs it everywhere so you can search it. Shared by [ymgbuilds](https://x.com/ymgbuilds) on X.
+- [mise](https://mise.jdx.dev/) - One command-line tool to manage all your developer tools and project settings. Shared by [ymgbuilds](https://x.com/ymgbuilds) on X.
+- [React Email](https://react.email/) - Build good-looking emails with simple, reusable code pieces. Shared by [ymgbuilds](https://x.com/ymgbuilds) on X.
 - [explainshell.com](https://explainshell.com/) - Paste a command-line command and see what every part of it means. Shared by [DeyRitoja](https://x.com/DeyRitoja) on X.
 - [Declutter your JavaScript & TypeScript projects](https://knip.dev/) - Finds unused files and code in your JavaScript project so you can delete them. Shared by [ymgbuilds](https://x.com/ymgbuilds) on X.
-- [Devhints](https://devhints.io/) - Quick cheat sheets for web development, short and easy to scan. Shared by [ymgbuilds](https://x.com/ymgbuilds) on X.
 - [GlitchTip](https://glitchtip.com/) - Open-source tool that tells you when your app crashes, and why. Shared by [ymgbuilds](https://x.com/ymgbuilds) on X.
+- [Devhints](https://devhints.io/) - Quick cheat sheets for web development, short and easy to scan. Shared by [ymgbuilds](https://x.com/ymgbuilds) on X.
 - [Umami](https://umami.is/) - A privacy-friendly, open-source way to see who visits your website. Shared by [ymgbuilds](https://x.com/ymgbuilds) on X.
 - [PyPI Stats](https://pypistats.com/) - See how often any Python package gets downloaded over time. Shared by [pypistats](https://x.com/pypistats) on X.
-- [craftUI](https://www.craftui.space/) - Polished shadcn/ui page sections, chat screens and backgrounds for SaaS sites. Shared by [Nil_phy_dreamer](https://x.com/Nil_phy_dreamer) on X.
 - [EasyUI](https://easyui.site/) - Open source animated React components you can copy and paste into a Tailwind site. Shared by [surajmaurya_m](https://x.com/surajmaurya_m) on X.
+- [craftUI](https://www.craftui.space/) - Polished shadcn/ui page sections, chat screens and backgrounds for SaaS sites. Shared by [Nil_phy_dreamer](https://x.com/Nil_phy_dreamer) on X.
 
 ## Design & Creative
 
 - [Scrolltide](https://www.scrolltide.co/) - Ready-made scrolling website looks, plus prompts to have AI build them for you. Shared by [amananimates](https://x.com/amananimates) on X.
-- [Mobbin](https://mobbin.com/) - Browse 600,000+ real app screenshots to get design ideas. Shared by [MarceloDesignX](https://x.com/MarceloDesignX) on X.
-- [React Components, Templates & Themes](https://21st.dev/) - 12,000+ copy-and-paste website parts for developers building web pages. Shared by [MarceloDesignX](https://x.com/MarceloDesignX) on X.
-- [React Bits](https://reactbits.dev/) - Free animated website pieces - moving text, backgrounds and cards - to copy in. Shared by [MarceloDesignX](https://x.com/MarceloDesignX) on X.
-- [HorizonX UI Kits, Textures, Shaders & Mockups for Vibe Coders](https://horizonx.so/) - Eye-catching backgrounds and design kits for building good-looking apps with AI. Shared by [MarceloDesignX](https://x.com/MarceloDesignX) on X.
 - [Refero](https://refero.design/) - A huge library of real website and app designs for inspiration. Shared by [MarceloDesignX](https://x.com/MarceloDesignX) on X.
+- [HorizonX UI Kits, Textures, Shaders & Mockups for Vibe Coders](https://horizonx.so/) - Eye-catching backgrounds and design kits for building good-looking apps with AI. Shared by [MarceloDesignX](https://x.com/MarceloDesignX) on X.
+- [React Bits](https://reactbits.dev/) - Free animated website pieces - moving text, backgrounds and cards - to copy in. Shared by [MarceloDesignX](https://x.com/MarceloDesignX) on X.
+- [React Components, Templates & Themes](https://21st.dev/) - 12,000+ copy-and-paste website parts for developers building web pages. Shared by [MarceloDesignX](https://x.com/MarceloDesignX) on X.
 - [Untitled UI](https://www.untitledui.com/) - Ready-made design pieces for Figma and code so you can build faster. Shared by [MarceloDesignX](https://x.com/MarceloDesignX) on X.
+- [Mobbin](https://mobbin.com/) - Browse 600,000+ real app screenshots to get design ideas. Shared by [MarceloDesignX](https://x.com/MarceloDesignX) on X.
 - [oneshotprompts](https://oneshotprompts.com/) - Describe the animation you want and get a ready prompt, with 900+ examples. Shared by [whizz_xD](https://x.com/whizz_xD) on X.
-- [UI Colors](https://uicolors.app/generate) - Turn one colour into a full Tailwind colour palette you can export. Shared by [noahelhadedy](https://x.com/noahelhadedy) on X.
-- [Slidshift](https://slidshift.com/) - 1,180 ready-made presentation slides to copy into Figma, PowerPoint or Keynote. Shared by [noahelhadedy](https://x.com/noahelhadedy) on X.
-- [Coolors](https://coolors.co/) - Generate colour palettes that work together, one tap at a time. Shared by [noahelhadedy](https://x.com/noahelhadedy) on X.
-- [Motion](https://designbookmark.com/motion) - Animated website pieces you add by pasting a prompt into Claude or Codex. Shared by [noahelhadedy](https://x.com/noahelhadedy) on X.
-- [Shotreel](https://shotreel.app/) - Turn your images into looping showcase videos right in your browser. Shared by [noahelhadedy](https://x.com/noahelhadedy) on X.
-- [DjectStudio](https://djectstudio.com/) - Website templates, Figma UI kits, pitch decks, icons and mockups from one studio. Shared by [noahelhadedy](https://x.com/noahelhadedy) on X.
-- [Hugeicons](https://hugeicons.com/) - 66,000+ icons in 11 styles for Figma, React, Flutter and more. Shared by [noahelhadedy](https://x.com/noahelhadedy) on X.
-- [Meshy](https://meshgradient.in/) - Make colourful blurred gradient backgrounds and export them as PNG for free. Shared by [noahelhadedy](https://x.com/noahelhadedy) on X.
-- [Neat Icons](https://neaticons.com/) - 8,604 matching icons in six styles for Figma, SVG and React, each with motion. Shared by [noahelhadedy](https://x.com/noahelhadedy) on X.
 - [Jitter](https://jitter.video/) - Make polished animations in your browser, even with no motion experience. Shared by [noahelhadedy](https://x.com/noahelhadedy) on X.
-- [Minimal Gallery](https://minimal.gallery/) - Hand-picked clean, modern website designs to browse for ideas. Shared by [noahelhadedy](https://x.com/noahelhadedy) on X.
+- [Coolors](https://coolors.co/) - Generate colour palettes that work together, one tap at a time. Shared by [noahelhadedy](https://x.com/noahelhadedy) on X.
+- [Neat Icons](https://neaticons.com/) - 8,604 matching icons in six styles for Figma, SVG and React, each with motion. Shared by [noahelhadedy](https://x.com/noahelhadedy) on X.
+- [Meshy](https://meshgradient.in/) - Make colourful blurred gradient backgrounds and export them as PNG for free. Shared by [noahelhadedy](https://x.com/noahelhadedy) on X.
+- [Hugeicons](https://hugeicons.com/) - 66,000+ icons in 11 styles for Figma, React, Flutter and more. Shared by [noahelhadedy](https://x.com/noahelhadedy) on X.
+- [Slidshift](https://slidshift.com/) - 1,180 ready-made presentation slides to copy into Figma, PowerPoint or Keynote. Shared by [noahelhadedy](https://x.com/noahelhadedy) on X.
+- [DjectStudio](https://djectstudio.com/) - Website templates, Figma UI kits, pitch decks, icons and mockups from one studio. Shared by [noahelhadedy](https://x.com/noahelhadedy) on X.
+- [Shotreel](https://shotreel.app/) - Turn your images into looping showcase videos right in your browser. Shared by [noahelhadedy](https://x.com/noahelhadedy) on X.
+- [Motion](https://designbookmark.com/motion) - Animated website pieces you add by pasting a prompt into Claude or Codex. Shared by [noahelhadedy](https://x.com/noahelhadedy) on X.
+- [UI Colors](https://uicolors.app/generate) - Turn one colour into a full Tailwind colour palette you can export. Shared by [noahelhadedy](https://x.com/noahelhadedy) on X.
 - [Free Faces](https://www.freefaces.gallery/) - A curated gallery of good-looking fonts that are free to use. Shared by [noahelhadedy](https://x.com/noahelhadedy) on X.
+- [Minimal Gallery](https://minimal.gallery/) - Hand-picked clean, modern website designs to browse for ideas. Shared by [noahelhadedy](https://x.com/noahelhadedy) on X.
 - [Cue](https://www.cuedesign.space/) - 316+ ready-made screens and parts for building good-looking AI apps. Shared by [Alok619308](https://x.com/Alok619308) on X.
 - [Pattterns](https://pattterns.app/) - Make seamless animated background patterns in your browser and export them as code, CSS, SVG, PNG or video. Shared by [RaotoleAditya](https://x.com/RaotoleAditya) on X.
+- [Iconsax](https://iconsax.io/) - A large icon collection for designers and developers, for Figma and code. Shared by [kail_designs](https://x.com/kail_designs) on X.
 - [Deck.Gallery](https://www.deck.gallery/) - Beautifully designed pitch decks and presentations, curated for inspiration. Shared by [kail_designs](https://x.com/kail_designs) on X.
-- [Gradient Lab](https://backgrounds.supply/gradient-lab) - Free animated gradient background maker - export as an image or 4K video. Shared by [kail_designs](https://x.com/kail_designs) on X.
 - [ASCII Magic](https://www.ascii-magic.com/) - Turn photos and videos into ASCII art, pixel art and 100+ other effects. Shared by [kail_designs](https://x.com/kail_designs) on X.
 - [Recent](https://recent.design/) - Fresh design inspiration: websites, launch videos, app screenshots and icons. Shared by [kail_designs](https://x.com/kail_designs) on X.
 - [playgrnd](https://www.playgrnd.tools/) - Free tiny design tools that run in your browser - no account, no uploads. Shared by [kail_designs](https://x.com/kail_designs) on X.
 - [Cosmos](https://www.cosmos.so/) - A calm space to collect and organize images that inspire you. Shared by [kail_designs](https://x.com/kail_designs) on X.
-- [Iconsax](https://iconsax.io/) - A large icon collection for designers and developers, for Figma and code. Shared by [kail_designs](https://x.com/kail_designs) on X.
+- [Gradient Lab](https://backgrounds.supply/gradient-lab) - Free animated gradient background maker - export as an image or 4K video. Shared by [kail_designs](https://x.com/kail_designs) on X.
 - [Spotted in Prod](https://www.spottedinprod.com/) - A curated collection of the best-designed iPhone apps and interactions. Shared by [kail_designs](https://x.com/kail_designs) on X.
-- [Oversight Supply](https://supply.madebyoversight.com/sections) - Pre-built website sections like heroes and portfolios you can drop in. Shared by [MaybeFlorent](https://x.com/MaybeFlorent) on X.
 - [Fontshare](https://www.fontshare.com/) - Free, good-looking fonts you can use in personal and commercial projects. Shared by [MaybeFlorent](https://x.com/MaybeFlorent) on X.
+- [Oversight Supply](https://supply.madebyoversight.com/sections) - Pre-built website sections like heroes and portfolios you can drop in. Shared by [MaybeFlorent](https://x.com/MaybeFlorent) on X.
 - [The Ad Archive](https://theadarchive.xyz/) - A big library of real ads to spark your own ideas. Shared by [thenouxnoux](https://x.com/thenouxnoux) on X.
 - [Navbar Gallery](https://www.navbar.gallery/) - Free web design inspiration for navigation: 600+ real navbars from live sites, captured on desktop and mobile with the menu open. Shared by [insanekrishnaa](https://x.com/insanekrishnaa) on X.
-- [Footer](https://www.footer.design/) - A gallery of website footers to get design ideas for the bottom of your page. Shared by [0x_Yakson](https://x.com/0x_Yakson) on X.
-- [Posts.design](https://posts.design/) - 5,200+ real social posts from top brands to inspire your own. Shared by [0x_Yakson](https://x.com/0x_Yakson) on X.
-- [Wonderlist](https://wonderlist.design/) - 127 premium website designs for Figma you can start from. Shared by [0x_Yakson](https://x.com/0x_Yakson) on X.
 - [Backgrounds Supply Jaw-Dropping Backgrounds for Your Projects](https://backgrounds.supply/) - A big pile of backgrounds, wallpapers and gradients for your designs. Shared by [0x_Yakson](https://x.com/0x_Yakson) on X.
-- [Iconly](https://iconly.design/) - 2,600+ icons for apps, games and websites to browse for ideas. Shared by [0x_Yakson](https://x.com/0x_Yakson) on X.
-- [60fps](https://60fps.design/) - See how top iPhone apps do their smooth animations, broken down frame by frame. Shared by [0x_Yakson](https://x.com/0x_Yakson) on X.
 - [on.design](https://on.design/) - A gallery of the best-looking websites, ranked by the community. Shared by [0x_Yakson](https://x.com/0x_Yakson) on X.
+- [Posts.design](https://posts.design/) - 5,200+ real social posts from top brands to inspire your own. Shared by [0x_Yakson](https://x.com/0x_Yakson) on X.
+- [Footer](https://www.footer.design/) - A gallery of website footers to get design ideas for the bottom of your page. Shared by [0x_Yakson](https://x.com/0x_Yakson) on X.
+- [Wonderlist](https://wonderlist.design/) - 127 premium website designs for Figma you can start from. Shared by [0x_Yakson](https://x.com/0x_Yakson) on X.
+- [60fps](https://60fps.design/) - See how top iPhone apps do their smooth animations, broken down frame by frame. Shared by [0x_Yakson](https://x.com/0x_Yakson) on X.
+- [Iconly](https://iconly.design/) - 2,600+ icons for apps, games and websites to browse for ideas. Shared by [0x_Yakson](https://x.com/0x_Yakson) on X.
 - [Design, Website & Logo Inspiration Inspora](https://www.inspora.design/) - A hand-picked library of design, logo and app icon inspiration. Shared by [handsher_NGU](https://x.com/handsher_NGU) on X.
-- [Cleanup.pictures](https://cleanup.pictures/) - Rub out unwanted people, objects or text from a photo in seconds. Shared by [jasoncoderx_ai](https://x.com/jasoncoderx_ai) on X.
 - [Clipdrop](https://clipdrop.co/) - AI photo tools to remove backgrounds, sharpen and enlarge pictures. Shared by [jasoncoderx_ai](https://x.com/jasoncoderx_ai) on X.
+- [Cleanup.pictures](https://cleanup.pictures/) - Rub out unwanted people, objects or text from a photo in seconds. Shared by [jasoncoderx_ai](https://x.com/jasoncoderx_ai) on X.
 - [Krea](https://www.krea.ai/) - Make and polish images and videos with AI in your browser. Shared by [jasoncoderx_ai](https://x.com/jasoncoderx_ai) on X.
 - [Kite](https://kite.new/) - A design canvas where your AI agents and your team work side by side, free to start. Shared by [itsloukman](https://x.com/itsloukman) on X.
 - [Realtime Colors](https://www.realtimecolors.com/) - See your colours and fonts on a real website before you commit to them. Shared by [AsumaCodes](https://x.com/AsumaCodes) on X.
 - [Apppshot](https://www.apppshot.xyz/) - A gallery of real App Store screenshot sets you can search by app, category or colour. Shared by [Prasanjit_ui](https://x.com/Prasanjit_ui) on X.
 - [SVG Backgrounds](https://svgbackgrounds.com/) - Free patterns, illustrations and backgrounds to drop into your website. Shared by [hooeem](https://x.com/hooeem) on X.
-- [Fontsource](https://fontsource.org/) - Free open-source fonts you can download and host on your own website. Shared by [hooeem](https://x.com/hooeem) on X.
+- [UI Layouts](https://www.ui-layouts.com/) - Creative free website parts you can copy straight into your own projects. Shared by [hooeem](https://x.com/hooeem) on X.
+- [HyperUI](https://hyperui.dev/llms.txt) - Free ready-made website parts with notes written for AI coding helpers. Shared by [hooeem](https://x.com/hooeem) on X.
 - [Lucide](https://lucide.dev/) - A free set of clean, matching icons you can use in any app or website. Shared by [hooeem](https://x.com/hooeem) on X.
 - [Pattern Craft](https://patterncraft.fun/) - Copy-paste background patterns and gradients to make websites look nicer. Shared by [hooeem](https://x.com/hooeem) on X.
 - [Landing Love](https://www.landing.love/) - Watch video recordings of great websites to see how they move and feel. Shared by [hooeem](https://x.com/hooeem) on X.
 - [The Component Gallery](https://component.gallery/) - Browse thousands of real interface parts from well-known design systems. Shared by [hooeem](https://x.com/hooeem) on X.
-- [HyperUI](https://hyperui.dev/llms.txt) - Free ready-made website parts with notes written for AI coding helpers. Shared by [hooeem](https://x.com/hooeem) on X.
-- [UI Layouts](https://www.ui-layouts.com/) - Creative free website parts you can copy straight into your own projects. Shared by [hooeem](https://x.com/hooeem) on X.
+- [Fontsource](https://fontsource.org/) - Free open-source fonts you can download and host on your own website. Shared by [hooeem](https://x.com/hooeem) on X.
 - [Scarlet](https://github.com/Forward-Future/scarlet) - A free, open-source AI video editor for Mac and Windows computers. Shared by [biscuitweb](https://x.com/biscuitweb) on X.
 - [RenderBoy](https://renderboy.dev/) - Rent cloud graphics cards by the second to render your Blender scenes. Shared by [earthtojake](https://x.com/earthtojake) on X.
 - [MotionVideo](https://motionvideo.xyz/) - A searchable gallery of AI-made motion videos, with the prompts behind them. Shared by [alaymanguy](https://x.com/alaymanguy) on X.
@@ -216,11 +219,11 @@ Found a link worth adding, or a dead one? [Send it here](https://thankmelater.gg
 - [Huemint](https://huemint.com/) - AI that creates color palettes for your brand, website or graphics. Shared by [ymgbuilds](https://x.com/ymgbuilds) on X.
 - [Fontjoy](https://fontjoy.com/) - Click once to get font pairs that look good together on your page. Shared by [ymgbuilds](https://x.com/ymgbuilds) on X.
 - [Colormind](https://colormind.io/) - Generate good-looking matching color palettes with AI in one click. Shared by [ymgbuilds](https://x.com/ymgbuilds) on X.
-- [Checklist Design](https://www.checklist.design/) - Handy checklists for designing websites, apps and user flows. Shared by [dellverli](https://x.com/dellverli) on X.
-- [Deceptive Patterns](https://deceptive.design/) - Learn the sneaky design tricks that fool people into clicking things. Shared by [dellverli](https://x.com/dellverli) on X.
 - [Nicelydone](https://nicelydone.club/) - Search 234,700 real app screenshots from 695 software products. Shared by [dellverli](https://x.com/dellverli) on X.
-- [Laws of UX](https://lawsofux.com/) - Simple psychology rules that help designers make easier-to-use products. Shared by [dellverli](https://x.com/dellverli) on X.
+- [Checklist Design](https://www.checklist.design/) - Handy checklists for designing websites, apps and user flows. Shared by [dellverli](https://x.com/dellverli) on X.
 - [Growth.Design](https://growth.design/) - Bite-sized lessons for getting better at product design and growth. Shared by [dellverli](https://x.com/dellverli) on X.
+- [Laws of UX](https://lawsofux.com/) - Simple psychology rules that help designers make easier-to-use products. Shared by [dellverli](https://x.com/dellverli) on X.
+- [Deceptive Patterns](https://deceptive.design/) - Learn the sneaky design tricks that fool people into clicking things. Shared by [dellverli](https://x.com/dellverli) on X.
 - [Illos](https://illos.dev/) - Animated illustrations and page sections for product sites, with a free set that needs no account. Shared by [navedux](https://x.com/navedux) on X.
 
 ## Learning & Research
@@ -233,8 +236,8 @@ Found a link worth adding, or a dead one? [Send it here](https://thankmelater.gg
 - [OWASP GenAI Security Project](https://genai.owasp.org/) - Plain guidance on the biggest security risks when using generative AI. Shared by [CyberRacheal](https://x.com/CyberRacheal) on X.
 - [25 best open source resources](https://resourcehive.dev/s/open-source) - A hand-picked list of 25 great ways to start contributing to open source. Shared by [akshtwts](https://x.com/akshtwts) on X.
 - [Edufly](https://edufly.dev/) - A free step-by-step roadmap to learn DevOps and cloud, with interview prep. Shared by [devops_nk](https://x.com/devops_nk) on X.
-- [A Tour of Go](https://go.dev/tour/) - Learn the Go programming language with hands-on lessons in your browser. Shared by [Ritanshu347](https://x.com/Ritanshu347) on X.
 - [The Modern JavaScript Tutorial](https://javascript.info/) - Clear, free lessons that teach JavaScript from the basics to advanced. Shared by [Ritanshu347](https://x.com/Ritanshu347) on X.
+- [A Tour of Go](https://go.dev/tour/) - Learn the Go programming language with hands-on lessons in your browser. Shared by [Ritanshu347](https://x.com/Ritanshu347) on X.
 - [ashishps1/awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources) - Free reading list for learning how big apps are built, and for interview prep. Shared by [shristiiverse](https://x.com/shristiiverse) on X.
 - [Learn Inference](https://learn-inference.com/) - An interactive guide to how generative AI models are served in production. Shared by [GonnabeNikhil](https://x.com/GonnabeNikhil) on X.
 - [Lakera Agent Breaker](https://play.lakera.ai/agent-breaker) - A game where you try to trick an AI, and learn how AI can be fooled. Shared by [CyberSecLad](https://x.com/CyberSecLad) on X.
@@ -265,10 +268,10 @@ Found a link worth adding, or a dead one? [Send it here](https://thankmelater.gg
 - [Gist of Go](https://antonz.org/go-concurrency/) - An interactive book that teaches concurrent programming in Go with exercises. Shared by [_3mmarx](https://x.com/_3mmarx) on X.
 - [Paul Graham](https://paulgraham.com/articles.html) - Classic essays on startups, programming and ideas, free reading for founders. Shared by [fajarfatimaK](https://x.com/fajarfatimaK) on X.
 - [AI Atlas](https://aiatlas.codefirsttech.ai/) - Free animated lessons on how AI chatbots and agents work, plus cloud basics. Shared by [techbyraghu](https://x.com/techbyraghu) on X.
-- [Startup School](https://www.startupschool.org/) - Y Combinator's free online lessons on how to start a company. Shared by [ramit_rawal](https://x.com/ramit_rawal) on X.
 - [GitHub Student Developer Pack](https://education.github.com/pack) - Free developer tools and learning resources for students. Shared by [ramit_rawal](https://x.com/ramit_rawal) on X.
-- [Recall](https://recallx.tech/) - Reminds you to redo solved coding problems right before you forget them. Shared by [vinitpatil193](https://x.com/vinitpatil193) on X.
+- [Startup School](https://www.startupschool.org/) - Y Combinator's free online lessons on how to start a company. Shared by [ramit_rawal](https://x.com/ramit_rawal) on X.
 - [Android Engineers](https://androidengineers.in/) - Free daily Android and AI challenges, roadmaps and lessons for mobile developers. Shared by [akshay81844](https://x.com/akshay81844) on X.
+- [Recall](https://recallx.tech/) - Reminds you to redo solved coding problems right before you forget them. Shared by [vinitpatil193](https://x.com/vinitpatil193) on X.
 
 ## Marketing & Growth
 
@@ -286,18 +289,19 @@ Found a link worth adding, or a dead one? [Send it here](https://thankmelater.gg
 - [LaunchVideo](https://launchvideo.in/) - Paste your website link and get a launch video with music, no editing needed. Shared by [itsmeekaran](https://x.com/itsmeekaran) on X.
 - [SEO & GEO Playbook (PDF)](https://drive.google.com/file/d/1c5Ltdco6Gec0q5-WuzYSxzKZa_PMZzJe/view) - A free guide to getting found on Google and in AI chatbot answers. Shared by [atulit_gaur](https://x.com/atulit_gaur) on X.
 - [Done by Alta](https://www.altahq.com/done) - An AI helper that preps your sales meetings and writes your follow-ups. Shared by [droidbuilds](https://x.com/droidbuilds) on X.
+- [Bandwagon](https://bandwagon.works/) - A team of builders who grew on X plans your growth with you, then the whole team posts your launch together. Shared by [JustinasRoland0](https://x.com/JustinasRoland0) on X.
 - [YT Outlier](https://ytoutlier.com/) - A free library of YouTube videos that massively outperformed their channel. Shared by [MavikFi](https://x.com/MavikFi) on X.
 - [TechDevs](https://www.techdevs.in/tools) - Nine free tools that check how Google and AI see your website. Shared by [Prithvi_Jadwani](https://x.com/Prithvi_Jadwani) on X.
 - [Shadowban Radar](https://shadowbanradar.com/) - Check if X is quietly hiding your posts - free, no login. Shared by [CanGrowthh](https://x.com/CanGrowthh) on X.
 - [Loudlaunch](https://www.loudlaunch.site/) - A service where AI and dev creators on X quote your launch post within 24 hours. Shared by [jatinprajapat29](https://x.com/jatinprajapat29) on X.
 - [Runmeg](https://www.runmeg.com/) - Turns your clips and a voiceover into ready-to-post vertical videos. Shared by [himanshuxspark](https://x.com/himanshuxspark) on X.
-- [Google Search Console](https://search.google.com/search-console/about) - Google's free tool to see how people find your site and fix search problems. Shared by [shubhranshu2009](https://x.com/shubhranshu2009) on X.
-- [Google Trends](https://trends.google.com/trends/) - See what the world is searching for, by topic, place and time. Shared by [shubhranshu2009](https://x.com/shubhranshu2009) on X.
 - [AnswerThePublic](https://answerthepublic.com/en) - Find the real questions people ask online about any topic. Shared by [shubhranshu2009](https://x.com/shubhranshu2009) on X.
+- [Google Trends](https://trends.google.com/trends/) - See what the world is searching for, by topic, place and time. Shared by [shubhranshu2009](https://x.com/shubhranshu2009) on X.
+- [Google Search Console](https://search.google.com/search-console/about) - Google's free tool to see how people find your site and fix search problems. Shared by [shubhranshu2009](https://x.com/shubhranshu2009) on X.
 - [Wow Keywords](https://wowkeywords.com/app-ideas) - 575 app ideas people already search for, where ranking is still easy. Shared by [DanKulkov](https://x.com/DanKulkov) on X.
 - [Creator Rate Card Maker](https://www.school4geeks.com/tools/rate-card-maker/) - Free tool for creators to build a rate card for brand deals. Shared by [imarun_chauhan](https://x.com/imarun_chauhan) on X.
-- [Ahrefs Webmaster Tools](https://ahrefs.com/webmaster-tools) - Free website stats and SEO insights to help your site get found. Shared by [IntimeDigital](https://x.com/IntimeDigital) on X.
 - [PageSpeed Insights](https://pagespeed.web.dev/) - Test how fast your web page loads and get tips to speed it up. Shared by [IntimeDigital](https://x.com/IntimeDigital) on X.
+- [Ahrefs Webmaster Tools](https://ahrefs.com/webmaster-tools) - Free website stats and SEO insights to help your site get found. Shared by [IntimeDigital](https://x.com/IntimeDigital) on X.
 - [Free GEO, SEO and GTM tools](https://freegtm.tools/) - 901 free SEO and marketing tools, each with its limits clearly listed. Shared by [rwxrwx_](https://x.com/rwxrwx_) on X.
 - [Marketing Tools Directory](https://marketerfinds.com/) - A hand-checked directory of 331 marketing tools for email, SEO, social and more. Shared by [mukuingrowth](https://x.com/mukuingrowth) on X.
 - [HackASO](https://hackaso.xyz/) - A Mac app that helps your app rank higher in the App Store. Shared by [mahanot_dikshit](https://x.com/mahanot_dikshit) on X.
@@ -311,6 +315,7 @@ Found a link worth adding, or a dead one? [Send it here](https://thankmelater.gg
 - [Ninite](https://ninite.com/) - Install lots of Windows apps at once with one clean click, no junk added. Shared by [heritum_75](https://x.com/heritum_75) on X.
 - [Shipframe](https://getshipframe.com/) - Make polished App Store and Google Play screenshots in minutes. Shared by [MaybeFlorent](https://x.com/MaybeFlorent) on X.
 - [YouTubeTranscript.dev](https://www.youtubetranscript.dev/) - Paste a YouTube link and get the full text of the video, free. Shared by [pranvtwt](https://x.com/pranvtwt) on X.
+- [Chess Clock & Over-the-Board Game Tracker Checkmate IRL](https://checkmateirl.com/) - Time your games, log every result, and build a real offline rating. Find players and venues near you. Free chess clock for over-the-board play. Shared by [7Schaubel](https://x.com/7Schaubel) on X.
 - [Chartink](https://chartink.com/screeners) - Scan Indian stocks with charts and ready-made screens for NSE and BSE. Shared by [hb_stocks](https://x.com/hb_stocks) on X.
 - [Creator payouts](https://unfair.so/payouts) - Every payment unfair.so has made to creators, and who those creators reach. Shared by [shoaib_szn](https://x.com/shoaib_szn) on X.
 - [OpenMount](https://openmount.space/) - Keeps all your files visible in Finder while they sit encrypted in the cloud, with a 7-day free trial. Shared by [vedantdotrpm](https://x.com/vedantdotrpm) on X.
@@ -355,9 +360,9 @@ Found a link worth adding, or a dead one? [Send it here](https://thankmelater.gg
 - [PerpDexList](https://perpdexlist.com/) - Compare fees and trading costs across 47 crypto futures exchanges. Shared by [cryppimagic](https://x.com/cryppimagic) on X.
 - [NEAR Docs](https://docs.near.org/) - Official guides for building apps and smart contracts on the NEAR blockchain. Shared by [Param_eth](https://x.com/Param_eth) on X.
 - [EVM Codes](https://www.evm.codes/) - An interactive guide to every low-level instruction Ethereum runs. Shared by [Param_eth](https://x.com/Param_eth) on X.
-- [Revoke.cash](https://revoke.cash/) - See which apps can spend your crypto tokens and cut off risky access. Shared by [Param_eth](https://x.com/Param_eth) on X.
 - [Foundry Book](https://www.getfoundry.sh/) - The official guide to Foundry, a fast toolkit for Ethereum smart contracts. Shared by [Param_eth](https://x.com/Param_eth) on X.
 - [Solana Playground](https://beta.solpg.io/) - Write, test and launch Solana programs right inside your web browser. Shared by [Param_eth](https://x.com/Param_eth) on X.
+- [Revoke.cash](https://revoke.cash/) - See which apps can spend your crypto tokens and cut off risky access. Shared by [Param_eth](https://x.com/Param_eth) on X.
 - [Stablecoin Infrastructure for Fintech Delora](https://delora.build/) - Move and convert stablecoins across networks, and build deposits, payouts and transfers with one integration. Shared by [fiyalkin](https://x.com/fiyalkin) on X.
 - [Web3 Career](https://web3.career/) - A job board for crypto and blockchain roles, with tens of thousands of openings. Shared by [orihimexweb3](https://x.com/orihimexweb3) on X.
 - [Alpha Finance](https://alphafinance.io/) - A free crypto dashboard with live market charts, yields and trader data. Shared by [0xvaidhik](https://x.com/0xvaidhik) on X.
